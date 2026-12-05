@@ -8,7 +8,7 @@
 # =============================================================================
 
 # ⚠️ ALTERE AQUI quando quiser atualizar a versão base
-FROM astraonline/astrachat:v4.20.1-0.0.1
+FROM astraonline/astrachat:v4.19.1-0.0.4
 
 # Aplica os patches enterprise nos arquivos corretos
 COPY patches/chatwoot_hub.rb                   /app/enterprise/lib/enterprise/chatwoot_hub.rb
